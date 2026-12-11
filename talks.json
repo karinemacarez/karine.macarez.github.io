@@ -1,46 +1,6 @@
 [
   {
-    "category": "Selected conference papers",
-    "year": "2027",
-    "title": "La miniaturisation de l’insurrection de Margueritte : Entre propagande coloniale et souvenir à collectionner",
-    "description": "20th-Century French Studies Colloquium — accepted",
-    "details": "",
-    "url": ""
-  },
-  {
-    "category": "Selected conference papers",
-    "year": "Dec. 2026",
-    "title": "The Absent Image: Writing as Vision in Ursula Sternberg-Hertz’s Wartime Diaries",
-    "description": "Association for Jewish Studies · Upcoming",
-    "details": "",
-    "url": ""
-  },
-  {
-    "category": "Selected conference papers",
-    "year": "June 2026",
-    "title": "De la carte postale à la contrerime : Miniaturisation de la pensée poétique chez Paul-Jean Toulet",
-    "description": "Poésie et poétique de la carte postale · Sorbonne Université",
-    "details": "",
-    "url": ""
-  },
-  {
-    "category": "Selected conference papers",
-    "year": "Mar. 2026",
-    "title": "L’imitation du style radiophonique par Lucien Rebatet dans Les décombres",
-    "description": "20th- and 21st-Century French and Francophone Studies International Colloquium · University of Notre Dame",
-    "details": "",
-    "url": ""
-  },
-  {
-    "category": "Selected conference papers",
-    "year": "Jan. 2026",
-    "title": "La contre-enquête graphologique de Félix Froissart dans l’Affaire Dreyfus",
-    "description": "École Polytechnique · ITEM/CNRS/ENS-PSL",
-    "details": "",
-    "url": ""
-  },
-  {
-    "category": "Invited lectures",
+    "category": "Invited Lectures",
     "year": "Nov. 2025",
     "title": "Material Culture and Public Perception during the Dreyfus Affair",
     "description": "University of Florida · Bud Shorstein Center for Jewish Studies",
@@ -48,10 +8,50 @@
     "url": ""
   },
   {
-    "category": "Invited lectures",
+    "category": "Invited Lectures",
     "year": "Apr. 2025",
     "title": "Collecting and Reading the Dreyfus Affair: Postcards, Photo Albums, and Journals",
     "description": "Lorraine Beitler Distinguished Lecture Series · University of Pennsylvania",
+    "details": "",
+    "url": ""
+  },
+  {
+    "category": "Conference Papers",
+    "year": "2027",
+    "title": "La miniaturisation de l’insurrection de Margueritte : Entre propagande coloniale et souvenir à collectionner",
+    "description": "20th-Century French Studies Colloquium — accepted",
+    "details": "",
+    "url": ""
+  },
+  {
+    "category": "Conference Papers",
+    "year": "Dec. 2026",
+    "title": "The Absent Image: Writing as Vision in Ursula Sternberg-Hertz’s Wartime Diaries",
+    "description": "Association for Jewish Studies · Upcoming",
+    "details": "",
+    "url": ""
+  },
+  {
+    "category": "Conference Papers",
+    "year": "June 2026",
+    "title": "De la carte postale à la contrerime : Miniaturisation de la pensée poétique chez Paul-Jean Toulet",
+    "description": "Poésie et poétique de la carte postale · Sorbonne Université",
+    "details": "",
+    "url": ""
+  },
+  {
+    "category": "Conference Papers",
+    "year": "Mar. 2026",
+    "title": "L’imitation du style radiophonique par Lucien Rebatet dans Les décombres",
+    "description": "20th- and 21st-Century French and Francophone Studies International Colloquium · University of Notre Dame",
+    "details": "",
+    "url": ""
+  },
+  {
+    "category": "Conference Papers",
+    "year": "Jan. 2026",
+    "title": "La contre-enquête graphologique de Félix Froissart dans l’Affaire Dreyfus",
+    "description": "École Polytechnique · ITEM/CNRS/ENS-PSL",
     "details": "",
     "url": ""
   }
