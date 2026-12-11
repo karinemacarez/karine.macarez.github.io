@@ -1,58 +1,104 @@
 [
   {
     "category": "Invited Lectures",
-    "year": "Nov. 2025",
-    "title": "Material Culture and Public Perception during the Dreyfus Affair",
-    "description": "University of Florida · Bud Shorstein Center for Jewish Studies",
-    "details": "",
-    "url": ""
+    "year": "2027",
+    "title": "From Readers to Chroniclers: Postcards and the Press during the Dreyfus Affair",
+    "description": "Lecture series for the exhibition “J’Accuse! Press, Polemic, and the Dreyfus Affair”, The Wiener Holocaust Library, Online, Feb. 11th (forthcoming)"
   },
   {
     "category": "Invited Lectures",
-    "year": "Apr. 2025",
+    "year": "2026",
+    "title": "Fort Chabrol Chronicles: Postcards and the Visual Construction of Political Myth during the Dreyfus Affair",
+    "description": "Workshop presentation: Cultural Production in the 19th Century, org. Gayle Zachmann & Richard Shryock, American University of Paris, June 23"
+  },
+  {
+    "category": "Invited Lectures",
+    "year": "2025",
+    "title": "Material Culture and Public Perception during the Dreyfus Affair",
+    "description": "Guest lecture, Gayle Zachmann's seminar, Bud Shorstein Center for Jewish Studies, University of Florida, Online, Nov. 21"
+  },
+  {
+    "category": "Invited Lectures",
+    "year": "2025",
     "title": "Collecting and Reading the Dreyfus Affair: Postcards, Photo Albums, and Journals",
-    "description": "Lorraine Beitler Distinguished Lecture Series · University of Pennsylvania",
-    "details": "",
-    "url": ""
+    "description": "Lorraine Beitler Collection Distinguished Lecture Series, Kislak Library, University of Pennsylvania, April 1"
   },
   {
     "category": "Conference Papers",
     "year": "2027",
-    "title": "La miniaturisation de l’insurrection de Margueritte : Entre propagande coloniale et souvenir à collectionner",
-    "description": "20th-Century French Studies Colloquium — accepted",
-    "details": "",
-    "url": ""
+    "title": "La miniaturisation de l’insurrection de Margueritte : entre propagande coloniale et souvenir à collectionner",
+    "description": "20th & 21st-Century French and Francophone Studies International Colloquium, University of Chicago, April 1-3 (accepted)"
   },
   {
     "category": "Conference Papers",
-    "year": "Dec. 2026",
-    "title": "The Absent Image: Writing as Vision in Ursula Sternberg-Hertz’s Wartime Diaries",
-    "description": "Association for Jewish Studies · Upcoming",
-    "details": "",
-    "url": ""
+    "year": "2026",
+    "title": "The Absent Image: Writing as Vision in Ursula Sternberg-Hertz's Wartime Diaries",
+    "description": "58th Annual Conference, Association for Jewish Studies, Philadelphia, Dec. 20 (forthcoming)"
   },
   {
     "category": "Conference Papers",
-    "year": "June 2026",
+    "year": "2026",
+    "title": "Proto-radio et circulation de la parole publique au temps de l'affaire Dreyfus",
+    "description": "NCFS 52nd Colloquium, Virginia Tech University, Nov. 6"
+  },
+  {
+    "category": "Conference Papers",
+    "year": "2026",
     "title": "De la carte postale à la contrerime : Miniaturisation de la pensée poétique chez Paul-Jean Toulet",
-    "description": "Poésie et poétique de la carte postale · Sorbonne Université",
-    "details": "",
-    "url": ""
+    "description": "Colloquium Poésie et poétique de la carte postale, Sorbonne Université, Paris, France, June 4"
   },
   {
     "category": "Conference Papers",
-    "year": "Mar. 2026",
-    "title": "L’imitation du style radiophonique par Lucien Rebatet dans Les décombres",
-    "description": "20th- and 21st-Century French and Francophone Studies International Colloquium · University of Notre Dame",
-    "details": "",
-    "url": ""
+    "year": "2026",
+    "title": "L'illusion de la parole radiophonique dans \"Les Décombres\" de Lucien Rebatet",
+    "description": "20th & 21st-Century French and Francophone Studies International Colloquium, University of Notre Dame, March 27"
   },
   {
     "category": "Conference Papers",
-    "year": "Jan. 2026",
-    "title": "La contre-enquête graphologique de Félix Froissart dans l’Affaire Dreyfus",
-    "description": "École Polytechnique · ITEM/CNRS/ENS-PSL",
-    "details": "",
-    "url": ""
+    "year": "2026",
+    "title": "La contre-enquête graphologique de Félix Froissart dans l'affaire Dreyfus",
+    "description": "Sciences et techniques dans la seconde moitié du XIXe siècle (ITEM/CNRS/ENS-PSL), École Polytechnique, Palaiseau, France, Jan. 22"
+  },
+  {
+    "category": "Conference Papers",
+    "year": "2025",
+    "title": "Masques et simulacre dans le Jeu de l'Oie de l'Affaire Dreyfus et de la Vérité",
+    "description": "NCFS 51st Colloquium, University of Nevada, Oct. 31"
+  },
+  {
+    "category": "Conference Papers",
+    "year": "2024",
+    "title": "Collecting and Reading the Dreyfus Affair through Postcards: A Dialectics between two collections",
+    "description": "56th Annual Conference, Association for Jewish Studies, Online, Dec. 17"
+  },
+  {
+    "category": "Conference Papers",
+    "year": "2024",
+    "title": "Collectionner et lire l'affaire Dreyfus à travers la carte postale (1899–1906)",
+    "description": "NCFS 49th Colloquium, Duke University, Sept. 19"
+  },
+  {
+    "category": "Conference Papers",
+    "year": "2023",
+    "title": "Palimpsestic Popular Imagery and Memory during the Dreyfus Affair",
+    "description": "55th Annual Conference, Association for Jewish Studies, San Francisco, Dec. 17"
+  },
+  {
+    "category": "Conference Papers",
+    "year": "2023",
+    "title": "L'impossible passage de la Louisiane créole à l'assimilation américaine",
+    "description": "NCFS 48th Colloquium, Johns Hopkins University, Nov. 11"
+  },
+  {
+    "category": "Conference Papers",
+    "year": "2022",
+    "title": "La fabrique des transclasses dans l'œuvre de George Sand",
+    "description": "23rd International George Sand Association Colloquium, Saint Louis University, June 13"
+  },
+  {
+    "category": "Conference Papers",
+    "year": "2009",
+    "title": "La Shoah en Sarthe : communauté juive sarthoise et réfugiés juifs (1939-1944)",
+    "description": "5th Colloquium of Amitiés judéo-lacaunaises, Lacaune, France, Sept. 13"
   }
 ]
