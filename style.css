@@ -3,3 +3,16 @@
 
 :root{--paper:#090909;--ink:#f4f0e7;--muted:#aaa69e;--accent:#bda47c;--line:#383530}nav{justify-content:center;padding:19px 24px}#links{justify-content:center;gap:20px}main{max-width:1100px}section{padding:54px 0}.hero{grid-template-columns:minmax(0,1fr) 180px;gap:50px;padding:55px 0}.hero h1{font-size:clamp(32px,4vw,46px);letter-spacing:-.02em;line-height:1.15}.hero .subtitle{font-size:19px}.heading{text-align:left;display:flex;align-items:baseline;gap:18px;margin-bottom:28px}.heading h2{margin:0;font-size:36px}.heading span{font-size:12px}h3{font-size:27px}h4{font-size:20px}.image-slot,.archive{background:#171717;border:1px solid #383530;color:var(--accent);font-size:16px}.cover{width:85px}.pub-group{border-top:1px solid var(--line)}.pub-group>summary{font-family:Georgia,serif;font-size:23px;padding:12px 0}.entry{grid-template-columns:90px minmax(0,1fr) auto}.skip:focus{background:#171717}button{cursor:pointer} [hidden]{display:none!important}@media(max-width:700px){nav{justify-content:flex-end}.hero{grid-template-columns:1fr 100px;gap:15px}.hero h1{font-size:32px}.hero .subtitle{font-size:16px}.entry{grid-template-columns:1fr}.cover{display:block}.heading h2{font-size:30px}}@media print{body{color:#111;background:white}a,.eyebrow,.year,.citation{color:#333}}
 #research .feature{grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:35px}#research figure{width:100%;max-width:420px;margin:0 auto}#research .image-slot{aspect-ratio:auto;min-height:110px;background:transparent;border:0;font-size:14px}#research .image-slot img{width:100%;height:auto;max-height:420px;object-fit:contain}#research .image-slot span{padding:16px} .image-slot img[hidden]{display:none!important}@media(max-width:700px){#research .feature{grid-template-columns:1fr}}
+
+/* Research: balanced text and postcard layout */
+#research .feature {
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 32px;
+  align-items: center;
+}
+#research figure { width: 100%; max-width: 600px; margin: 0 auto; }
+#research .image-slot img { display: block; width: 100%; height: auto; max-height: none; object-fit: contain; }
+#research figcaption { text-align: center; }
+@media (max-width: 700px) {
+  #research .feature { grid-template-columns: 1fr; gap: 24px; }
+}
